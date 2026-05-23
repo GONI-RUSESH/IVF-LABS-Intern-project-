@@ -71,9 +71,3 @@ This project demonstrates how data analytics can support healthcare and IVF labo
 👨‍💻 Author
 
 Goni Rusesh
-
-🔗 Connect With Me
-
-LinkedIn: [Add Your LinkedIn Profile Link]
-
-GitHub: [https://github.com/GONI-RUSESH]
